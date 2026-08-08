@@ -146,14 +146,3 @@ Using Keil: use the Flash Download/Load option in the Debug session to program t
 - HAL and CMSIS drivers include their own licenses in `Drivers/*/LICENSE.txt`. The repository itself does not include an explicit top-level license file; add one if you plan to make this public/publishable.
 
 ---
-
-## Contributing / Notes
-- If you want this README committed, I can prepare a PR that replaces the small existing README.md with this content.
-- If you want detailed flash and debug instructions for a specific adapter (ST-Link vs J-Link) or CI-based builds, say which one and I will add precise commands.
-
----
-
-## Try asking
-- "Can you commit this README.md to the repository as a single change?"
-- "Which exact board/STM32F103 variant are you using so I can add board-specific wiring and UART pins?"
-- "Do you want step-by-step instructions for flashing via ST-Link CLI, OpenOCD, or Keil?"
